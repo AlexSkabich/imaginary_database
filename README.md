@@ -1,5 +1,5 @@
 Database project for my university DB course
 
-Working on project:
+Participants of the project:
 1. Turkin Roman
 2. Valeeva Lavina

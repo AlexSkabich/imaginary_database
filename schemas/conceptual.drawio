@@ -13,7 +13,7 @@
         <mxCell id="7UTBvNkcIpz78oUe7821-59" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=tableLayout;horizontal=1;startSize=26;horizontalStack=0;html=1;fontColor=#ffffff;fillColor=#1b6ae1;strokeColor=#124da3;" value="threads" vertex="1">
           <mxGeometry height="140" width="200" x="360" y="80" as="geometry" />
         </mxCell>
-        <mxCell id="7UTBvNkcIpz78oUe7821-60" parent="7UTBvNkcIpz78oUe7821-59" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="PK | id &#xa;FK | board_id" vertex="1">
+        <mxCell id="7UTBvNkcIpz78oUe7821-60" parent="7UTBvNkcIpz78oUe7821-59" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="PK | id &#xa;FK | boards_id" vertex="1">
           <mxGeometry height="114" width="200" y="26" as="geometry" />
         </mxCell>
         <mxCell id="7UTBvNkcIpz78oUe7821-61" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=tableLayout;horizontal=1;startSize=26;horizontalStack=0;html=1;fontColor=#ffffff;fillColor=#b85921;strokeColor=#7e3d17;" value="posts" vertex="1">
@@ -70,7 +70,7 @@
         <mxCell id="7UTBvNkcIpz78oUe7821-97" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=tableLayout;horizontal=1;startSize=30;horizontalStack=0;html=1;fontColor=#ffffff;fillColor=light-dark(#B85921,#ACC1D7);strokeColor=light-dark(#B85921,#ACC1D7);" value="moderators" vertex="1">
           <mxGeometry height="100" width="200" x="-280" y="240" as="geometry" />
         </mxCell>
-        <mxCell id="7UTBvNkcIpz78oUe7821-98" parent="7UTBvNkcIpz78oUe7821-97" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="PK | id&#xa;FK | moderator_id" vertex="1">
+        <mxCell id="7UTBvNkcIpz78oUe7821-98" parent="7UTBvNkcIpz78oUe7821-97" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;" value="PK | id&#xa;" vertex="1">
           <mxGeometry height="70" width="200" y="30" as="geometry" />
         </mxCell>
         <mxCell id="7UTBvNkcIpz78oUe7821-99" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=tableLayout;horizontal=1;startSize=30;horizontalStack=0;html=1;fontColor=#ffffff;fillColor=light-dark(#B85921,#ACC1D7);strokeColor=light-dark(#B85921,#ACC1D7);" value="mod_logs" vertex="1">
@@ -107,12 +107,6 @@
           <mxGeometry height="100" relative="1" width="100" as="geometry">
             <mxPoint x="-380" y="350" as="sourcePoint" />
             <mxPoint x="50" y="390" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="7n1_iExew3WYtQGVAnTC-5" edge="1" parent="1" source="7UTBvNkcIpz78oUe7821-100" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmandOne;startArrow=ERmandOne;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.53;entryY=1.053;entryDx=0;entryDy=0;entryPerimeter=0;" target="7UTBvNkcIpz78oUe7821-96" value="">
-          <mxGeometry height="100" relative="1" width="100" as="geometry">
-            <mxPoint x="210" y="770" as="sourcePoint" />
-            <mxPoint x="310" y="670" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="7n1_iExew3WYtQGVAnTC-6" edge="1" parent="1" source="7UTBvNkcIpz78oUe7821-100" style="edgeStyle=entityRelationEdgeStyle;fontSize=12;html=1;endArrow=ERmandOne;startArrow=ERmandOne;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.505;exitY=1.056;exitDx=0;exitDy=0;exitPerimeter=0;" target="7UTBvNkcIpz78oUe7821-64" value="">
